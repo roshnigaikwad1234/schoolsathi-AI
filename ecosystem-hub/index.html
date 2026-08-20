@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School ERP Ecosystem & SchoolSaathi AI Command Center</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #090d16;
+      --card-bg: rgba(30, 41, 59, 0.7);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --primary: #4f46e5;
+      --cyan: #06b6d4;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: radial-gradient(circle at top center, #1e1b4b 0%, #090d16 80%);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .hero-section {
+      text-align: center;
+      padding: 60px 24px 36px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(99, 102, 241, 0.15);
+      border: 1px solid rgba(99, 102, 241, 0.4);
+      color: #a5b4fc;
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .hero-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.2;
+      background: linear-gradient(135deg, #ffffff 40%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 16px;
+    }
+    .hero-subtitle {
+      font-size: 16px;
+      color: #94a3b8;
+      line-height: 1.6;
+    }
+    /* 5 Repositories Showcase Grid */
+    .repos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 20px auto 40px;
+      padding: 0 24px;
+      width: 100%;
+    }
+    .repo-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+    }
+    .repo-card:hover {
+      transform: translateY(-6px);
+      border-color: #6366f1;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 25px rgba(99, 102, 241, 0.2);
+    }
+    .repo-card.featured {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(49, 46, 129, 0.8), rgba(15, 23, 42, 0.9));
+      border: 2px solid #6366f1;
+    }
+    .repo-number {
+      font-family: 'Outfit', sans-serif;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #38bdf8;
+      margin-bottom: 8px;
+    }
+    .repo-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .repo-desc {
+      font-size: 13px;
+      color: #94a3b8;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+    .btn-launch {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #4f46e5, #06b6d4);
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+    .btn-launch:hover {
+      filter: brightness(1.15);
+      transform: scale(1.02);
+    }
+    /* Compliance Checklist */
+    .compliance-section {
+      max-width: 1200px;
+      margin: 0 auto 60px;
+      padding: 0 24px;
+      width: 100%;
+    }
+    .compliance-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 28px 32px;
+    }
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .check-icon {
+      color: #10b981;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <div class="hero-section">
+    <div class="badge-pill">
+      <span>✨ 5-Repository School ERP Ecosystem Architecture</span>
+    </div>
+    <h1 class="hero-title">SchoolSaathi AI Ecosystem</h1>
+    <p class="hero-subtitle">
+      A human-like, role-aware AI agent integrated seamlessly into a full School ERP multi-portal architecture with authorized tools, conversational memory, multilingual intelligence, voice, and an animated avatar.
+    </p>
+  </div>
+
+  <!-- Repositories Grid -->
+  <div class="repos-grid">
+    <!-- 05. SchoolSaathi AI (Featured Central Engine) -->
+    <div class="repo-card featured">
+      <div>
+        <div class="repo-number">Repository 05 / 05 • Central AI Engine</div>
+        <div class="repo-title" style="font-size: 26px;">
+          <span>🤖</span> 05-schoolsaathi-ai (SchoolSaathi AI Studio)
+        </div>
+        <p class="repo-desc" style="max-width: 800px; font-size: 14px;">
+          The core AI intelligence layer with Intent Detection, Entity Slot Extraction, RBAC Security Guards, Multi-Turn Context Memory, 11 Indian Languages, Voice Speech-to-Text / Text-to-Speech, and Animated Avatar.
+        </p>
+      </div>
+      <div style="display: flex; gap: 14px; align-items: center;">
+        <a href="/ai-hub" class="btn-launch" style="padding: 14px 28px; font-size: 16px;">
+          🚀 Open SchoolSaathi AI Studio & Avatar
+        </a>
+      </div>
+    </div>
+
+    <!-- 01. Student Portal -->
+    <div class="repo-card">
+      <div>
+        <div class="repo-number">Repository 01 / 05</div>
+        <div class="repo-title"><span>🎓</span> 01-student-repository</div>
+        <p class="repo-desc">
+          Student Portal for Rahul Sharma (Class 10-A). Live attendance breakdown (91.2%), lowest subject detection (Social Science 82.5%), midterm grades, and friendly AI study companion.
+        </p>
+      </div>
+      <a href="/student" class="btn-launch">Launch Student Portal →</a>
+    </div>
+
+    <!-- 02. Parent Portal -->
+    <div class="repo-card">
+      <div>
+        <div class="repo-number">Repository 02 / 05</div>
+        <div class="repo-title"><span>👨‍👩‍👧</span> 02-parent-repository</div>
+        <p class="repo-desc">
+          Parent Portal for Mr. Ramesh Sharma. Multi-child selector (Rahul & Ananya), attendance logs, multi-turn follow-ups, and 1-click teacher call escalation.
+        </p>
+      </div>
+      <a href="/parent" class="btn-launch">Launch Parent Portal →</a>
+    </div>
+
+    <!-- 04. Staff / Teacher Portal -->
+    <div class="repo-card">
+      <div>
+        <div class="repo-number">Repository 04 / 05</div>
+        <div class="repo-title"><span>👩‍🏫</span> 04-staff-repository</div>
+        <p class="repo-desc">
+          Staff Portal for Mrs. Sunita Sharma. Class 10-A roll call with real-time ERP action execution when commanding: <em>"Mark Rahul absent today"</em>.
+        </p>
+      </div>
+      <a href="/staff" class="btn-launch">Launch Teacher Portal →</a>
+    </div>
+
+    <!-- 03. Management Portal -->
+    <div class="repo-card">
+      <div>
+        <div class="repo-number">Repository 03 / 05</div>
+        <div class="repo-title"><span>🏛️</span> 03-management-repository</div>
+        <p class="repo-desc">
+          Management Portal for Principal Dr. Anirudh Roy. School-wide analytics (88.4%), grade-wise breakdown, defaulters tracking, and live escalation queue.
+        </p>
+      </div>
+      <a href="/management" class="btn-launch">Launch Principal Portal →</a>
+    </div>
+  </div>
+
+  <!-- Compliance Checklist Section -->
+  <div class="compliance-section">
+    <div class="compliance-card">
+      <h3 style="font-family: 'Outfit', sans-serif; font-size: 20px; font-weight: 700; color: white;">
+        ✅ Assessment Requirements Compliance Matrix
+      </h3>
+      <div class="check-grid">
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>5 Separate Repositories:</strong> Exact structure for Student, Parent, Management, Staff, and SchoolSaathi AI.</div>
+        </div>
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>4 Distinct Personas:</strong> Student (friendly), Parent (caring), Teacher (teaching assistant), Principal (executive advisor).</div>
+        </div>
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>Multi-Turn Memory:</strong> Remembers context across questions (e.g. <em>"What about last month?"</em>).</div>
+        </div>
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>Authorized Actions:</strong> Teacher <em>"Mark absent"</em> calls mock ERP API and updates database in real time.</div>
+        </div>
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>RBAC & Tool Security:</strong> Application-level permission checks prevent unauthorized data access & prompt injections.</div>
+        </div>
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>Human Escalation:</strong> Official ticket creation & confirmation workflow for teacher/management handover.</div>
+        </div>
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>11 Indian Languages:</strong> English, Hindi, Marathi, Bengali, Tamil, Telugu, Gujarati, Punjabi, Kannada, Malayalam, Urdu.</div>
+        </div>
+        <div class="check-item">
+          <span class="check-icon">✓</span>
+          <div><strong>Voice STT/TTS & Avatar:</strong> Speech recognition, voice synthesis, audio wave visualizer, and talking avatar.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

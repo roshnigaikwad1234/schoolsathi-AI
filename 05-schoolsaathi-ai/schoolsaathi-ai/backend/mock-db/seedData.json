@@ -1,0 +1,244 @@
+{
+  "schoolInfo": {
+    "name": "Delhi Public Model School",
+    "academicYear": "2026-2027",
+    "currentTerm": "Term 1",
+    "totalWorkingDays": 136
+  },
+  "students": [
+    {
+      "id": "S001",
+      "name": "Rahul Sharma",
+      "rollNo": 15,
+      "class": "10-A",
+      "parentId": "P001",
+      "overallAttendance": 91.2,
+      "presentDays": 124,
+      "absentDays": 12,
+      "totalDays": 136,
+      "subjectAttendance": {
+        "Mathematics": 94.5,
+        "Science": 92.0,
+        "English": 96.0,
+        "Social Science": 82.5,
+        "Hindi": 91.0
+      },
+      "lastMonthAttendance": 88.5,
+      "recentAbsences": ["2026-08-12", "2026-08-04", "2026-07-22"],
+      "examResults": {
+        "Midterm": {
+          "Mathematics": 88,
+          "Science": 85,
+          "English": 92,
+          "Social Science": 78,
+          "Hindi": 84,
+          "Percentage": 85.4
+        }
+      },
+      "classTeacherId": "T001",
+      "classTeacherName": "Mrs. Sunita Sharma"
+    },
+    {
+      "id": "S002",
+      "name": "Priya Patel",
+      "rollNo": 22,
+      "class": "10-A",
+      "parentId": "P002",
+      "overallAttendance": 78.4,
+      "presentDays": 106,
+      "absentDays": 30,
+      "totalDays": 136,
+      "subjectAttendance": {
+        "Mathematics": 72.0,
+        "Science": 76.5,
+        "English": 84.0,
+        "Social Science": 80.0,
+        "Hindi": 79.5
+      },
+      "lastMonthAttendance": 74.0,
+      "recentAbsences": ["2026-08-18", "2026-08-14", "2026-08-08"],
+      "examResults": {
+        "Midterm": {
+          "Mathematics": 74,
+          "Science": 79,
+          "English": 88,
+          "Social Science": 81,
+          "Hindi": 76,
+          "Percentage": 79.6
+        }
+      },
+      "classTeacherId": "T001",
+      "classTeacherName": "Mrs. Sunita Sharma"
+    },
+    {
+      "id": "S003",
+      "name": "Aarav Mehta",
+      "rollNo": 5,
+      "class": "9-B",
+      "parentId": "P003",
+      "overallAttendance": 95.6,
+      "presentDays": 130,
+      "absentDays": 6,
+      "totalDays": 136,
+      "subjectAttendance": {
+        "Mathematics": 98.0,
+        "Science": 96.0,
+        "English": 94.0,
+        "Social Science": 93.0,
+        "Hindi": 97.0
+      },
+      "lastMonthAttendance": 96.0,
+      "recentAbsences": ["2026-07-28"],
+      "examResults": {
+        "Midterm": {
+          "Mathematics": 95,
+          "Science": 94,
+          "English": 90,
+          "Social Science": 91,
+          "Hindi": 92,
+          "Percentage": 92.4
+        }
+      },
+      "classTeacherId": "T002",
+      "classTeacherName": "Mr. Vikram Verma"
+    },
+    {
+      "id": "S004",
+      "name": "Ananya Sharma",
+      "rollNo": 8,
+      "class": "6-C",
+      "parentId": "P001",
+      "overallAttendance": 93.4,
+      "presentDays": 127,
+      "absentDays": 9,
+      "totalDays": 136,
+      "subjectAttendance": {
+        "Mathematics": 92.0,
+        "Science": 95.0,
+        "English": 96.0,
+        "Social Science": 90.0,
+        "Hindi": 94.0
+      },
+      "lastMonthAttendance": 91.0,
+      "recentAbsences": ["2026-08-01"],
+      "examResults": {
+        "Midterm": {
+          "Mathematics": 90,
+          "Science": 92,
+          "English": 95,
+          "Social Science": 88,
+          "Hindi": 91,
+          "Percentage": 91.2
+        }
+      },
+      "classTeacherId": "T003",
+      "classTeacherName": "Mrs. Rekha Joshi"
+    }
+  ],
+  "parents": [
+    {
+      "id": "P001",
+      "name": "Mr. Ramesh Sharma",
+      "phone": "+91 98765 43210",
+      "email": "ramesh.sharma@example.com",
+      "childrenIds": ["S001", "S004"]
+    },
+    {
+      "id": "P002",
+      "name": "Mrs. Sunita Patel",
+      "phone": "+91 98765 12345",
+      "email": "sunita.patel@example.com",
+      "childrenIds": ["S002"]
+    },
+    {
+      "id": "P003",
+      "name": "Mr. Rajesh Mehta",
+      "phone": "+91 98765 67890",
+      "email": "rajesh.mehta@example.com",
+      "childrenIds": ["S003"]
+    }
+  ],
+  "teachers": [
+    {
+      "id": "T001",
+      "name": "Mrs. Sunita Sharma",
+      "subject": "Mathematics",
+      "assignedClasses": ["10-A", "10-B"],
+      "isClassTeacherOf": "10-A",
+      "email": "sunita.teacher@school.edu",
+      "phone": "+91 98111 22334"
+    },
+    {
+      "id": "T002",
+      "name": "Mr. Vikram Verma",
+      "subject": "Science",
+      "assignedClasses": ["9-B", "8-A"],
+      "isClassTeacherOf": "9-B",
+      "email": "vikram.verma@school.edu",
+      "phone": "+91 98222 33445"
+    }
+  ],
+  "management": [
+    {
+      "id": "M001",
+      "name": "Dr. Anirudh Roy",
+      "role": "Principal",
+      "email": "principal@school.edu",
+      "schoolStats": {
+        "totalStudents": 1450,
+        "totalTeachers": 68,
+        "overallAttendance": 88.4,
+        "todayAttendance": 89.2,
+        "defaultersCount": 42,
+        "gradeWiseAttendance": {
+          "Class 10": 90.2,
+          "Class 9": 89.1,
+          "Class 8": 87.5,
+          "Class 7": 86.8,
+          "Class 6": 88.6
+        }
+      }
+    }
+  ],
+  "classes": {
+    "10-A": {
+      "className": "10-A",
+      "classTeacher": "Mrs. Sunita Sharma",
+      "room": "Room 302",
+      "studentIds": ["S001", "S002"]
+    },
+    "9-B": {
+      "className": "9-B",
+      "classTeacher": "Mr. Vikram Verma",
+      "room": "Room 204",
+      "studentIds": ["S003"]
+    },
+    "6-C": {
+      "className": "6-C",
+      "classTeacher": "Mrs. Rekha Joshi",
+      "room": "Room 108",
+      "studentIds": ["S004"]
+    }
+  },
+  "dailyAttendanceLogs": {
+    "2026-08-20": {
+      "S001": "present",
+      "S002": "present",
+      "S003": "present",
+      "S004": "present"
+    }
+  },
+  "supportTickets": [
+    {
+      "requestId": "REQ-1001",
+      "type": "Teacher Call Request",
+      "requestedBy": "Mr. Ramesh Sharma (P001)",
+      "targetRole": "Teacher",
+      "targetName": "Mrs. Sunita Sharma",
+      "studentName": "Rahul Sharma",
+      "reason": "Discuss Math midterm performance and attendance",
+      "status": "Scheduled",
+      "createdAt": "2026-08-19T10:30:00Z"
+    }
+  ]
+}
